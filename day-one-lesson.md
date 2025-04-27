@@ -8,11 +8,11 @@ ________________________________________
 •	Website: https://code.visualstudio.com/
 •	Purpose:
 VS Code is a lightweight yet powerful code editor that is highly recommended for Python development. It offers:
-o	Syntax highlighting
-o	Autocomplete features
-o	Integrated debugging tools
-o	Git integration
-o	A vast ecosystem of extensions for enhancing productivity
+•	Syntax highlighting
+•	Autocomplete features
+•	Integrated debugging tools
+•	Git integration
+•	A vast ecosystem of extensions for enhancing productivity
 Note: You can install Python directly through VS Code during setup if you haven't already installed it.
 ________________________________________
 3. Downloading Git
