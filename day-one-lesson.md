@@ -55,13 +55,6 @@ Steps:
 ________________________________________
 7. Writing Your First Python Code
 You will create your first .py file and understand basic syntax:
-Code Example 1:
-msg = "Kapiti is in Kenya"
-print(msg)
-
-if msg == "Kapiti is in Kenya":
-    print("Let's visit Kapiti")
-
 Key Notes:
 •	Variables use underscores _ instead of spaces.
 •	Strings are enclosed in double quotes ""
